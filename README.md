@@ -1,6 +1,6 @@
 ### SINMEC-CO2-CH4-Solubility
 
-This repository contains a numerical framework for computing the solubility of CO₂–CH₄ gas mixtures in pure water and brine. The methodology couples the CoolProp library (Bell et al., 2014) for the evaluation of thermophysical properties with Reaktoro (Leal, 2015) for chemical equilibrium calculations.
+This repository contains a numerical framework for computing the solubility of CO₂–CH₄ gas mixtures in pure water and brine. The methodology couples the CoolProp library (Bell et al., 2014) for the evaluation of thermophysical properties with Reaktoro (Leal, 2015) for chemical equilibrium calculations. Details can be found in XXXXXX[link_to_published_work]. 
 
 
 
